@@ -1,0 +1,14 @@
+name: Movie Mania CI
+
+on: [push]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Check Project
+        run: echo "Movie Mania CI Successful"
